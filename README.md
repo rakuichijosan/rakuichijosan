@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ángel 👋
 
-<!--
-**rakuichijosan/rakuichijosan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation (RPA) Developer & IT Consultant  
+Power Automate (Desktop/Cloud) • IBM AIX / IBM i / RHEL • React / Node.js • Security-minded
 
-Here are some ideas to get you started:
+## What I do
+- 🤖 Build RPA automations (attended/unattended) with best practices (logging, error handling, reusable components).
+- 🖥️ Support infrastructure and operations (IBM AIX, IBM i, RHEL, troubleshooting).
+- 🌐 Develop web solutions (React/Node.js) and work with databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- ✅ Microsoft Power Automate RPA Developer Associate  
+- ✅ Laiye RPA Level 2  
+- ✅ Laiye Chatbot Level 1
+
+## Tech stack
+Power Automate • JavaScript • React • Node.js • SQL • Linux • IBM AIX • IBM i • Git
+
+## Links
+- 💼 LinkedIn: https://www.linkedin.com/in/angel-p-gomez-572bb9239/
